@@ -22,3 +22,22 @@
     }
 
 ```
+
+## Java Stream Examples
+- Converting List to Set (Good for removing duplicates)
+``` java
+Set<Integer> set = Arrays.asList(1, 3, 4, 6).stream().collect(Collectors.toSet());
+```
+
+## Collection Initialization
+``` java
+// 1. Using Google Guava Library
+Sets.newHashSet("a" ,"b");
+
+// 2. Using Double brace initialization
+new HashSet<String>() {{
+    add("a");
+    add("b");
+}}; 
+```
+
