@@ -41,3 +41,10 @@ new HashSet<String>() {{
 }}; 
 ```
 
+## Comparison
+``` java
+// 1. Comparing Integer (Java 7)
+Integer.compare(5, 7);
+
+```
+
