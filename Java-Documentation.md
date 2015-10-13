@@ -35,7 +35,7 @@ Set<Integer> set = Arrays.asList(1, 3, 4, 6).stream().collect(Collectors.toSet()
 Sets.newHashSet("a" ,"b");
 
 // 2. Using Double brace initialization
-new HashSet<String>() {{
+new HashSet<String>() {{ // Anonymous Class + Static Initializer
     add("a");
     add("b");
 }}; 
@@ -47,4 +47,6 @@ new HashSet<String>() {{
 Integer.compare(5, 7);
 
 ```
+
+
 
